@@ -1,0 +1,18 @@
+# Generated datasets and Python caches
+__pycache__/
+*.py[cod]
+.venv/
+demo_dataset/
+output/
+outputs/
+rgb/
+depth/
+depth_preview/
+meta/
+*.3dm
+*.rimage
+*.exr
+*.npy
+*.f32
+*.log
+.env
