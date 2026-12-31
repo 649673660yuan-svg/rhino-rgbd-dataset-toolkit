@@ -1,0 +1,2 @@
+OpenEXR>=3.3
+numpy>=1.24
